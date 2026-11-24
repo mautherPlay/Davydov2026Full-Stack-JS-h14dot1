@@ -1,0 +1,107 @@
+@use '../utils' as utils;
+
+#registration-form {
+  @extend %centered-text;
+
+  > h2 {
+    font-size: 32px;
+  }
+
+  form {
+    @extend %centered-text;
+
+    section > h3 {
+      font-size: 20px;
+    }
+  }
+}
+
+.form-section-personal {
+  padding: utils.$spacing-lg;
+
+  > label {
+    font-size: 18px;
+  }
+}
+
+.form-section-preferences {
+  padding: utils.$spacing-lg 400px 0;
+}
+
+.consent-option {
+  padding: utils.$spacing-lg utils.$spacing-sm;
+}
+
+.form-section-notifications {
+  padding: utils.$spacing-lg 400px;
+}
+
+.form-section-comments {
+  padding: utils.$spacing-2xl utils.$spacing-lg utils.$spacing-lg;
+}
+
+.form-section-actions {
+  padding: utils.$spacing-md;
+}
+
+.form-actions {
+  @extend %centered-text;
+}
+
+form {
+  input,
+  select,
+  textarea {
+    background-color: utils.$color-white;
+    color: utils.$color-rosewood;
+  }
+
+  input,
+  select {
+    border: 1px solid utils.$color-mahogany;
+
+    &:focus {
+      outline: 2px solid utils.$color-sunburst;
+    }
+  }
+
+  textarea {
+    background-color: utils.$color-white;
+    color: utils.$color-rosewood;
+
+    &:focus {
+      outline: 2px solid utils.$color-sunburst;
+    }
+  }
+
+  fieldset {
+    border: 2px solid utils.$color-mahogany;
+  }
+
+  input:checked {
+    accent-color: utils.$color-mahogany;
+  }
+
+  button {
+    &[type='submit'] {
+      border: 1px solid utils.$color-mahogany;
+      background-color: utils.$color-spruce;
+      color: utils.$color-rosewood;
+    }
+
+    &[type='reset'] {
+      border: 1px solid utils.$color-mahogany;
+      background-color: utils.$color-sunburst;
+      color: utils.$color-rosewood;
+    }
+
+    &:hover,
+    &:focus {
+      background-color: utils.$color-sunburst;
+    }
+  }
+}
+
+#registration-form form .consent-option > label input:checked {
+  accent-color: utils.$color-sunburst;
+}

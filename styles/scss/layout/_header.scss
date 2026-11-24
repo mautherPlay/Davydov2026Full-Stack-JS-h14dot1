@@ -1,0 +1,94 @@
+@use '../utils' as utils;
+
+header {
+  background-color: utils.$color-mahogany;
+  padding: utils.$spacing-md 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+
+  .container {
+    @include utils.flex(center);
+
+    @media (max-width: 768px) {
+      flex-wrap: wrap;
+      row-gap: utils.$spacing-sm;
+    }
+  }
+
+  h1 {
+    flex: 1 1 0%;
+    font-size: 24px;
+    margin-bottom: 0;
+  }
+
+  nav {
+    > ul {
+      list-style: none;
+      @include utils.flex(center, flex-start, 12px);
+    }
+
+    li {
+      margin-bottom: 0;
+    }
+
+    a {
+      &:link,
+      &:visited {
+        color: utils.$color-white;
+        transition: color 0.5s ease-in-out;
+      }
+
+      &:hover,
+      &:focus {
+        color: utils.$color-sunburst;
+      }
+
+      &:active {
+        color: utils.$color-spruce;
+      }
+    }
+  }
+
+  .header-icons {
+    list-style-type: none;
+    @include utils.flex(center, flex-end, 10px);
+    flex: 1 1 0%;
+
+    li {
+      box-sizing: border-box;
+      @include utils.flex(center, center);
+      width: 40px;
+      height: 40px;
+      flex: 0 0 40px;
+      border: 1px solid utils.$color-spruce;
+      border-radius: 50%;
+    }
+
+    a {
+      width: 100%;
+      height: 100%;
+      background-color: utils.$color-mahogany;
+      @include utils.flex(center, center);
+      border-radius: 50%;
+      transition: background-color 1s linear;
+
+      &:hover,
+      &:focus {
+        background-color: black;
+
+        svg {
+          fill: utils.$color-sunburst;
+        }
+      }
+    }
+
+    svg {
+      display: block;
+      width: 50%;
+      height: 50%;
+      fill: utils.$color-white;
+      transition: fill 1s linear;
+    }
+  }
+}

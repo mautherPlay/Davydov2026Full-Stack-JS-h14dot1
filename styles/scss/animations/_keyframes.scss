@@ -1,0 +1,36 @@
+@use '../utils' as utils;
+
+@keyframes motion {
+  0% {
+    border-style: dotted;
+  }
+  100% {
+    border-style: dashed;
+  }
+}
+
+@keyframes brand-flicker {
+  0%,
+  100% {
+    transform: rotate(2deg) scale(1);
+  }
+  25% {
+    transform: rotate(-1deg) scale(1.05);
+  }
+  50% {
+    transform: rotate(-2deg) scale(1);
+  }
+  75% {
+    transform: rotate(1deg) scale(1.05);
+  }
+}
+
+@keyframes text-flicker {
+  0%,
+  100% {
+    color: utils.$color-mahogany;
+  }
+  50% {
+    color: utils.$color-rosewood;
+  }
+}

@@ -1,0 +1,129 @@
+@use '../utils' as utils;
+
+main {
+  section {
+    border-top: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    padding: utils.$spacing-md 0;
+
+    > .container > :last-child {
+      @extend %section-container-last-child;
+    }
+
+    h2 {
+      margin-bottom: utils.$spacing-md;
+    }
+
+    h3 {
+      margin-bottom: utils.$spacing-sm;
+    }
+
+    p {
+      margin-bottom: utils.$spacing-md;
+    }
+  }
+}
+
+.under-hero,
+#classic-models,
+#electric-models,
+#bass-models {
+  @extend %centered-text;
+}
+
+.under-hero {
+  background-color: utils.$color-spruce;
+  color: utils.$color-rosewood;
+
+  > h2 + p {
+    font-size: 20px;
+  }
+
+  > h2 ~ p {
+    color: utils.$color-mahogany;
+  }
+}
+
+#classic-models,
+#bass-models {
+  background-color: utils.$color-white;
+  color: utils.$color-rosewood;
+}
+
+#electric-models {
+  background-color: utils.$color-rosewood;
+  color: utils.$color-white;
+}
+
+#classic-models,
+#electric-models,
+#bass-models {
+  > h2 {
+    font-size: 32px;
+  }
+
+  > p {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  .cards {
+    color: utils.$color-rosewood;
+  }
+}
+
+#classic-models .cards {
+  background-color: utils.$color-spruce;
+  color: utils.$color-rosewood;
+}
+
+#bass-models .cards {
+  background-color: utils.$color-sunburst;
+  color: utils.$color-rosewood;
+}
+
+#electric-models .cards {
+  background-color: utils.$color-rosewood;
+  color: utils.$color-spruce;
+}
+
+#about-us {
+  @extend %centered-text;
+  background-color: utils.$color-rosewood;
+  color: utils.$color-white;
+
+  > .container {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: utils.$spacing-md;
+  }
+
+  .container > h2 {
+    color: utils.$color-spruce;
+    grid-column: 1 / -1;
+  }
+
+  article {
+    @extend %section-container-last-child;
+
+    > h3 {
+      color: utils.$color-spruce;
+      font-size: 28px;
+      @extend %centered-text;
+    }
+
+    > p {
+      line-height: 1.5;
+
+      &:first-of-type::first-letter {
+        color: utils.$color-sunburst;
+        font-size: 24px;
+      }
+    }
+
+    > :last-child,
+    &:last-child {
+      @extend %section-container-last-child;
+    }
+  }
+}

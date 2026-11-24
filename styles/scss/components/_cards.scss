@@ -1,0 +1,53 @@
+@use '../utils' as utils;
+
+.cards {
+  list-style: none;
+  margin-bottom: utils.$spacing-md;
+  padding: utils.$spacing-md;
+  @include utils.flex(stretch, flex-start, utils.$spacing-md);
+  flex-wrap: wrap;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.card {
+  background-color: inherit;
+  color: inherit;
+  @extend %centered-text;
+  padding: utils.$spacing-md;
+  position: relative;
+  @include utils.flex(center, flex-start, utils.$spacing-sm);
+  flex-direction: column;
+  flex: 1 1 280px;
+
+  &:last-child {
+    @extend %section-container-last-child;
+  }
+}
+
+.card-number {
+  color: utils.$color-rosewood;
+  position: absolute;
+  top: 15px;
+  left: 15px;
+}
+
+.card-image {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  align-self: center;
+
+  > img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+.card > h3 {
+  font-size: 22px;
+  margin-bottom: 0;
+}

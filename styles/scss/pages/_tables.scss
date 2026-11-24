@@ -1,0 +1,16 @@
+@use '../utils' as utils;
+
+th,
+td {
+  border: 1px solid utils.$color-rosewood;
+}
+
+th {
+  @extend %centered-text;
+}
+
+table {
+  border-collapse: collapse;
+  margin-inline: auto;
+  margin-bottom: utils.$spacing-xl;
+}

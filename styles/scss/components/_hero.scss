@@ -1,0 +1,64 @@
+@use '../utils' as utils;
+
+.hero {
+  background-image: url('../images/hero.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  @extend %centered-text;
+  padding: 192px 0;
+}
+
+.hero-title {
+  color: utils.$color-white;
+  font-size: 64px;
+}
+
+.hero-subtitle {
+  color: utils.$color-white;
+  font-size: 24px;
+}
+
+.hero-button {
+  background-color: utils.$color-white;
+  color: utils.$color-rosewood;
+  border-radius: 25px;
+  padding: utils.$spacing-sm utils.$spacing-xl;
+  font-size: 18px;
+  text-decoration: none;
+  display: block;
+  width: fit-content;
+  margin: utils.$spacing-2xl auto 0;
+  font-family: utils.$font-main;
+  position: relative;
+  transition:
+    background-color 0.5s linear,
+    color 0.5s linear,
+    transform 0.5s linear;
+
+  &:link,
+  &:visited {
+    color: utils.$color-rosewood;
+  }
+
+  &:hover,
+  &:focus {
+    background-color: utils.$color-mahogany;
+    color: utils.$color-sunburst;
+    transform: scale(1.1);
+
+    &::after {
+      border-color: white;
+    }
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 3px solid utils.$color-mahogany;
+    border-radius: inherit;
+    animation: motion 400ms infinite alternate;
+    transition: border-color 0.5s linear;
+  }
+}

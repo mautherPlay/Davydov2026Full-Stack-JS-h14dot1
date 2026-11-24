@@ -1,0 +1,18 @@
+@use '../utils' as utils;
+
+.brand-link {
+  display: inline-block;
+  padding: utils.$spacing-xs;
+  border-radius: 5px;
+  background-color: utils.$color-sunburst;
+  color: utils.$color-mahogany;
+  text-decoration: none;
+  animation:
+    brand-flicker 1.5s infinite,
+    text-flicker 1.5s infinite;
+
+  &:hover,
+  &:focus {
+    background-color: utils.$color-spruce;
+  }
+}

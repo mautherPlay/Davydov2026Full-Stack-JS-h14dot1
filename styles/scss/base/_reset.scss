@@ -1,0 +1,17 @@
+@use '../utils' as utils;
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol {
+  @extend %text-reset;
+}
+
+button {
+  cursor: pointer;
+}

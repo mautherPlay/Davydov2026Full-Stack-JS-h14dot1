@@ -1,0 +1,32 @@
+@use '../utils' as utils;
+
+footer {
+  color: utils.$color-white;
+  @extend %centered-text;
+  background-color: utils.$color-mahogany;
+  padding: utils.$spacing-md 0;
+  bottom: 0;
+
+  a {
+    display: inline-block;
+    margin-bottom: utils.$spacing-sm;
+    position: fixed;
+    right: 48px;
+    bottom: 5px;
+    transition: color 0.5s ease-in-out;
+
+    &:link,
+    &:visited {
+      color: utils.$color-link;
+    }
+
+    &:hover,
+    &:focus {
+      color: utils.$color-sunburst;
+    }
+  }
+
+  p {
+    @extend %section-container-last-child;
+  }
+}

@@ -1,0 +1,18 @@
+@use '../utils' as utils;
+
+body {
+  background-color: utils.$color-mahogany;
+  color: utils.$color-white;
+  font-family: utils.$font-main;
+
+  &.registration-page {
+    background-color: utils.$color-white;
+    color: utils.$color-rosewood;
+  }
+}
+
+.container {
+  max-width: 1400px;
+  padding: 0 utils.$spacing-md;
+  margin: 0 auto;
+}
