@@ -15,7 +15,7 @@
 .card {
   background-color: inherit;
   color: inherit;
-  @extend %centered-text;
+  text-align: center;
   padding: utils.$spacing-md;
   position: relative;
   @include utils.flex(center, flex-start, utils.$spacing-sm);
@@ -23,7 +23,7 @@
   flex: 1 1 280px;
 
   &:last-child {
-    @extend %section-container-last-child;
+    margin-bottom: 0;
   }
 }
 

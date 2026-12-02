@@ -1,14 +1,14 @@
 @use '../utils' as utils;
 
 #registration-form {
-  @extend %centered-text;
+  text-align: center;
 
   > h2 {
     font-size: 32px;
   }
 
   form {
-    @extend %centered-text;
+    text-align: center;
 
     section > h3 {
       font-size: 20px;
@@ -45,7 +45,7 @@
 }
 
 .form-actions {
-  @extend %centered-text;
+  text-align: center;
 }
 
 form {

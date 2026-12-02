@@ -7,7 +7,7 @@ main {
     padding: utils.$spacing-md 0;
 
     > .container > :last-child {
-      @extend %section-container-last-child;
+      margin-bottom: 0;
     }
 
     h2 {
@@ -28,7 +28,7 @@ main {
 #classic-models,
 #electric-models,
 #bass-models {
-  @extend %centered-text;
+  text-align: center;
 }
 
 .under-hero {
@@ -88,7 +88,7 @@ main {
 }
 
 #about-us {
-  @extend %centered-text;
+  text-align: center;
   background-color: utils.$color-rosewood;
   color: utils.$color-white;
 
@@ -104,12 +104,12 @@ main {
   }
 
   article {
-    @extend %section-container-last-child;
+    margin-bottom: 0;
 
     > h3 {
       color: utils.$color-spruce;
       font-size: 28px;
-      @extend %centered-text;
+      text-align: center;
     }
 
     > p {
@@ -123,7 +123,7 @@ main {
 
     > :last-child,
     &:last-child {
-      @extend %section-container-last-child;
+      margin-bottom: 0;
     }
   }
 }

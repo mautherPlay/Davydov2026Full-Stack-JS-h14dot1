@@ -2,7 +2,7 @@
 
 footer {
   color: utils.$color-white;
-  @extend %centered-text;
+  text-align: center;
   background-color: utils.$color-mahogany;
   padding: utils.$spacing-md 0;
   bottom: 0;
@@ -27,6 +27,6 @@ footer {
   }
 
   p {
-    @extend %section-container-last-child;
+    margin-bottom: 0;
   }
 }
